@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dénis Ekpetsou | Développeur Full-Stack</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">BIG<span>DEV</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#skills">Stack</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#contact" class="btn-contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="subtitle">Disponible pour de nouveaux défis</p>
+            <h1>Je bâtis des <span>expériences web</span> haute performance.</h1>
+            <p class="description">
+                Je suis <strong>Dénis Ekpetsou</strong>, développeur spécialisé dans la création de solutions sur mesure alliant design moderne et robustesse technique.
+            </p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn-primary">Voir mes travaux</a>
+                <a href="#contact" class="btn-secondary">Discutons de votre projet</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <img src="bigdev.png" alt="Dénis Ekpetsou" class="floating">
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title">Projets Sélectionnés</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-img" style="background-color: #eef2ff;"></div>
+                <div class="project-info">
+                    <h3>E-commerce Modern Stack</h3>
+                    <p>Solution complète avec paiement sécurisé et gestion de stock en temps réel.</p>
+                    <div class="tags"><span>React</span> <span>Node.js</span> <span>Stripe</span></div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img" style="background-color: #fff7ed;"></div>
+                <div class="project-info">
+                    <h3>Dashboard SaaS</h3>
+                    <p>Interface d'administration intuitive pour l'analyse de données complexes.</p>
+                    <div class="tags"><span>Next.js</span> <span>TypeScript</span> <span>Chart.js</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Ma Stack Technique</h2>
+            <div class="skills-flex">
+                <div class="skill-category">
+                    <i class="fas fa-code"></i>
+                    <h4>Frontend</h4>
+                    <p>React, Next.js, Tailwind CSS, TypeScript</p>
+                </div>
+                <div class="skill-category">
+                    <i class="fas fa-server"></i>
+                    <h4>Backend</h4>
+                    <p>Node.js, Express, PostgreSQL, MongoDB</p>
+                </div>
+                <div class="skill-category">
+                    <i class="fas fa-tools"></i>
+                    <h4>Outils</h4>
+                    <p>Docker, Git, AWS, Figma</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container contact-section">
+        <div class="contact-card">
+            <h2>Prêt à donner vie à votre idée ?</h2>
+            <p>Collaborons pour créer quelque chose d'exceptionnel.</p>
+            <form id="contact-form">
+                <input type="text" placeholder="Votre nom" required>
+                <input type="email" placeholder="Votre email" required>
+                <textarea placeholder="Parlez-moi de votre projet..." rows="5"></textarea>
+                <button type="submit" class="btn-primary">Envoyer le message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Big Dev - Dénis Ekpetsou. Fait avec passion.</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>
